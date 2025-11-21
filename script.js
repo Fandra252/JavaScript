@@ -1,0 +1,4 @@
+function console() {
+  console.log("Hello, World!");
+}
+console();
